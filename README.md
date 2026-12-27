@@ -28,7 +28,6 @@ SOC ownership.
 | Lab | Skills | Repository |
 | --- | --- | --- |
 | Vulnerability Assessment Report | NIST SP 800-30 Rev. 1, access-control scope, risk analysis | [vulnerability-ass-rep](https://github.com/laroper/vulnerability-ass-rep) |
-| PASTA Threat Modeling | PASTA framework, attack simulation and threat analysis | [pasta-threat](https://github.com/laroper/pasta-threat) |
 
 ## Networking
 
